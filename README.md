@@ -1,4 +1,12 @@
-# Erdős Problem #1158: a split certificate for ex₃(9) = 54
+# Erdős Problem #1158: finite extremal-number certificates
+
+## Order 10 update: 73 ≤ ex₃(10) ≤ 76
+
+The ten-vertex result improves both ends of [the earlier interval 72–77](https://erdosproblemaday.com/submission/46gnr4). The [73-triple witness](n10_73.json) gives the lower bound. For the upper bound, the computation rules out a family of 77 triples with 5,334 checked projection refutations and four checked extension refutations. It uses the certified nine-vertex bound and base list below. It neither determines the exact ten-vertex value nor settles the asymptotic problem. The heuristic search did not find a 74-triple witness; that failure does not rule one out.
+
+See the [order-10 proof and replay guide](README-n10.md). Download the [order-10 code ZIP](erdos1158-n10-code.zip) and proof volumes [1](erdos1158-n10-proof-volume-1.zip), [2](erdos1158-n10-proof-volume-2.zip), [3](erdos1158-n10-proof-volume-3.zip), [4](erdos1158-n10-proof-volume-4.zip), and [5](erdos1158-n10-proof-volume-5.zip). Verify them with [the order-10 archive checksums](SHA256SUMS-n10-archives), then extract the code and volumes alongside the order-9 files. Every volume is a standalone ZIP. To check the lower-bound witness directly: `python3 finite.py check 10 73 n10_73.json`.
+
+## Order 9: ex₃(9) = 54
 
 Forbidding the complete 3-partite, 3-uniform hypergraph `K(2,2,2)`, the maximum number of triples on nine vertices is **54**. This independently certifies the finite value reported by [Danzper](https://erdosproblemaday.com/submission/46gnr4). It does not answer the [asymptotic question in Erdős Problem #1158](https://www.erdosproblems.com/1158).
 
