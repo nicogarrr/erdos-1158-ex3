@@ -4,7 +4,11 @@
 
 Let `ex₃(n)` be the largest number of edges of a 3-uniform hypergraph on `n` vertices with no copy of `K(2,2,2)`. This package gives an explicit certificate that **96 ≤ ex₃(11) ≤ 101**. The lower bound is unconditional. The upper bound uses the separately certified order-10 upper bound of 74. Neither an exact value at order 11 nor a new asymptotic result is claimed.
 
-## The two bounds
+## Current comparison
+
+[Our exact order-10 certificate](../exact-73/) lowers this package's original ceiling from 101 to 100 by the same deletion count. The 96-triple witness is unchanged. [Danzper's updated computation](https://github.com/Danzper/erdos-partial-results/commit/5498ad2cf7e0c7a6cd16f189987a4b67e65ec291) already gives 95–100; our witness improves only the lower endpoint of that interval. Their earlier tracker entry, cited below, still gives 95–105. No priority claim is made.
+
+## The two bounds in the original package
 
 - `n11_96.json` lists 96 distinct triples of `{1,...,11}`. The first checker enumerates each of the 6,930 partitions of a six-set into three unordered pairs and checks that its eight crossing triples are never all present. The second builds the common link graph for each of the 55 unordered vertex pairs. A copy of `K(2,2,2)` with that pair as a part exists exactly when the common link graph contains a `C₄`: its two opposite vertices are the second pair and the other opposite vertices are the third pair. The second checker excludes every such cycle by checking the common-neighbour counts of all 1,980 opposite-pair candidates across the link graphs.
 - If an 11-vertex example has `m` triples, their total number over its 11 induced 10-vertex subgraphs is `8m`: each triple survives exactly eight choices of the deleted vertex. Each subgraph has at most 74 triples by the [order-10 certificate](https://github.com/nicogarrr/erdos-1158-ex3/commit/f9088f0b33373fc6b99d2e5ee153d112e427afd8). Thus `8m ≤ 11 × 74 = 814`, so `m ≤ 101`.
@@ -32,7 +36,7 @@ The seed file is **not** a witness; it contains one octahedron. On the recorded 
 
 ## Public-source check and limits on priority
 
-[Danzper previously reported 95 ≤ ex₃(11) ≤ 105](https://erdosproblemaday.com/submission/46gnr4); the tracker reports checking the 95-triple witness. The interval 96–101 improves those two bounds. This is a comparison with that specific prior result, not a claim of priority. A result on 11 vertices **in each part**, a graph rather than a 3-graph, or an asymptotic exponent does not settle this finite instance.
+[Danzper's earlier tracker entry](https://erdosproblemaday.com/submission/46gnr4) gives 95–105. Their newer repository version linked above gives 95–100. This source check is not a claim of first discovery. In particular, a result on 11 vertices **in each part**, a graph rather than a 3-graph, or an asymptotic exponent does not settle this finite instance.
 
 | Source inspected | Scope and finding |
 |---|---|

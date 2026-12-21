@@ -2,11 +2,11 @@
 
 ## Order 11: 96 ≤ ex₃(11) ≤ 100
 
-The [order-11 package](order-11/) gives an explicit [96-triple witness](order-11/n11_96.json) with no `K(2,2,2)`, verified by two exhaustive checkers. The original package gave a ceiling of 101 using the then-known order-10 bound of 74. With the [exact order-10 value of 73](exact-73/), summing over the eleven 10-vertex deletions gives `8m ≤ 11 × 73 = 803`, hence `m ≤ 100`. The witness is unchanged. This narrows the published [95–105 interval reported by Danzper](https://erdosproblemaday.com/submission/46gnr4), without giving an exact order-11 value or settling the asymptotic problem.
+The [order-11 package](order-11/) gives an explicit [96-triple witness](order-11/n11_96.json) with no `K(2,2,2)`, verified by two exhaustive checkers. The original package gave a ceiling of 101 using the then-known order-10 bound of 74. With the [exact order-10 value of 73](exact-73/), summing over the eleven 10-vertex deletions gives `8m ≤ 11 × 73 = 803`, hence `m ≤ 100`. The witness is unchanged. Compared with [Danzper's updated 95–100 interval](https://github.com/Danzper/erdos-partial-results/commit/5498ad2cf7e0c7a6cd16f189987a4b67e65ec291), our witness improves the lower bound from 95 to 96; the ceiling of 100 agrees with theirs. Their [earlier tracker entry](https://erdosproblemaday.com/submission/46gnr4) lists 95–105. This does not determine the exact order-11 value or settle the asymptotic problem.
 
 ## Order 10: ex₃(10) = 73
 
-The [order-10 proof and replay guide](exact-73/) combines the [73-triple witness](n10_73.json) with an exhaustive exclusion of 74 triples. Minimum degrees 20 and 21 are excluded by checked DRAT extension proofs; minimum degree 22 is excluded by reproducible enumeration of 7,857,674 bases, not by DRAT. The packages include the source, inputs and receipts; the guide states which large proof archives are distributed. This gives the exact finite value and does not settle the asymptotic problem.
+The [order-10 proof and replay guide](exact-73/) independently certifies the exact finite value [also reported by Danzper](https://github.com/Danzper/erdos-partial-results/commit/5498ad2cf7e0c7a6cd16f189987a4b67e65ec291). It combines the [73-triple witness](n10_73.json) with an exhaustive exclusion of 74 triples. Minimum degrees 20 and 21 are excluded by checked DRAT extension proofs; minimum degree 22 is excluded by reproducible enumeration of 7,857,674 bases, not by DRAT. The packages include the source, inputs and receipts; the guide states which large proof archives are distributed. This does not settle the asymptotic problem.
 
 ### Previous milestone: 73 ≤ ex₃(10) ≤ 74
 

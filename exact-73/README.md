@@ -1,6 +1,6 @@
 # Exact order-ten value: ex₃(10) = 73
 
-For 3-uniform hypergraphs avoiding the complete tripartite `K(2,2,2)`, the [existing 73-triple witness](../n10_73.json) and the exclusion of 74 triples give **ex₃(10) = 73**. This is a finite result, not a solution of the [asymptotic Erdős Problem #1158](https://www.erdosproblems.com/1158). It improves the earlier [72–77 interval reported by Danzper](https://erdosproblemaday.com/submission/46gnr4). The argument uses the earlier order-nine value 54 reported by Danzper and independently certified in this repository.
+For 3-uniform hypergraphs avoiding the complete tripartite `K(2,2,2)`, the [existing 73-triple witness](../n10_73.json) and the exclusion of 74 triples give **ex₃(10) = 73**. This is an independent certification of the same exact value [previously reported by Danzper using a different enumeration](https://github.com/Danzper/erdos-partial-results/commit/5498ad2cf7e0c7a6cd16f189987a4b67e65ec291). Danzper's [earlier tracker entry](https://erdosproblemaday.com/submission/46gnr4) gives the superseded 72–77 interval. The argument also uses the earlier order-nine value 54 reported by Danzper and independently certified in this repository. This is a finite result, not a solution of the [asymptotic Erdős Problem #1158](https://www.erdosproblems.com/1158).
 
 ## Proof and downloads
 
