@@ -1,0 +1,6 @@
+Matching checker: n=11, edges=96, partitions=6930, sha256=b4b7fc94475b8bcf7e13d1cb8c34be075842b4f43b044a5f79a4db9f7fdfa796
+Common-link checker: n=11, edges=96, apex_pairs=55, opposite_pairs=1980, sha256=b4b7fc94475b8bcf7e13d1cb8c34be075842b4f43b044a5f79a4db9f7fdfa796
+Matching checker: n=11, edges=95, partitions=6930, sha256=97cc342c7c4c4684df34a7249f79a5ed18492ecc8e48db4120240176529bcf28
+Common-link checker: n=11, edges=95, apex_pairs=55, opposite_pairs=1980, sha256=97cc342c7c4c4684df34a7249f79a5ed18492ecc8e48db4120240176529bcf28
+Matching checker: n=11, edges=95, partitions=6930, sha256=0f15e1e03d993d3537631b00883135808d7a79bb97f7116c8e4334a6cea92c35
+Common-link checker: n=11, edges=95, apex_pairs=55, opposite_pairs=1980, sha256=0f15e1e03d993d3537631b00883135808d7a79bb97f7116c8e4334a6cea92c35

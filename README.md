@@ -1,5 +1,9 @@
 # Erdős Problem #1158: finite extremal-number certificates
 
+## Order 11: 96 ≤ ex₃(11) ≤ 101
+
+The [order-11 package](order-11/) gives an explicit [96-triple witness](order-11/n11_96.json) with no `K(2,2,2)`, verified by two exhaustive checkers. If an 11-vertex family has `m` triples, summing over its eleven 10-vertex deletions counts each triple eight times. Thus `8m ≤ 11 × 74 = 814` by the order-10 upper bound, giving `m ≤ 101`. This narrows the published [95–105 interval reported by Danzper](https://erdosproblemaday.com/submission/46gnr4). It does not determine the exact value or settle the asymptotic problem.
+
 ## Order 10: 73 ≤ ex₃(10) ≤ 74
 
 The [new certificate](upper-74/) rules out 75 triples. It checks all 301,355 bases in 589 guarded projection batches, refutes all 11,726 inequivalent 53-triple extensions and all five 54-triple extensions, and depends on the earlier order-9 and order-10 certificates below. The lower bound is still the [explicit 73-triple witness](n10_73.json), checked by two independent methods. A 74-triple witness is not ruled out; the exact order-10 value remains undetermined by this work.
