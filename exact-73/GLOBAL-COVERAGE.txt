@@ -1,0 +1,7 @@
+Erdos #1158 target 74, minimum degree 21.
+Canonical table: 11,726 rows, candidates75-m53-canon.tsv SHA-256 948062aecbf6583724edd5f31902927124a0981e3286be3fc74003577a71db55.
+Base table: 301,355 rows, bases8-ge36.mask SHA-256 b46d1cc76fa095325d1e6a20cce8979de3a7a12f970f4b52bd8360551d6011ee.
+Coverage: exact [0,11726), 60 inventory entries = 30 pilot rows in worker ZIP + 59 row ZIPs with 11,696 proofs. No gaps, overlaps, duplicate ranges, or witness files.
+All ZIP CRCs, archive row inventories, and included per-proof SHA-256 lists verified. External manifests/indexes verified where supplied. Pilot [0,30) independently replayed here with drat-trim: VERIFIED 30/30. Other row proofs carry producer replay receipts; they were not rerun here.
+Reference drat-trim commit: 2e3b2dc0ecf938addbd779d42877b6ed69d9a985. Reference Kissat commit: 33c079a734580d31b0b11ed1552e7579b00ffe95.
+Persistent source copies: source/ (all currently received packages and indexes). Global inventory is machine-readable in GLOBAL-COVERAGE.tsv.
