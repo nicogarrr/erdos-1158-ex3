@@ -1,6 +1,12 @@
 # Erdős Problem #1158: finite extremal-number certificates
 
-## Order 10 update: 73 ≤ ex₃(10) ≤ 76
+## Order 10: 73 ≤ ex₃(10) ≤ 75
+
+The [new certificate](upper-75/) rules out 76 triples. The exhaustive split covers 301,355 eight-vertex bases, with DRAT refutations in 589 guarded projection batches after blocking five checked intermediates. Five additional DRAT refutations show that none of those intermediates extends to 76 triples. This uses the separately certified order-9 result below. The lower bound is the [same 73-triple witness](n10_73.json), checked by two independent methods.
+
+An [exploratory local-74 appendix](local-74/) records fixed-core and near-witness exclusions. Those are restricted computations, not a global exclusion of 74 triples. Neither package settles the exact order-10 value or the asymptotic question.
+
+### Previous milestone: 73 ≤ ex₃(10) ≤ 76
 
 The ten-vertex result improves both ends of [the earlier interval 72–77](https://erdosproblemaday.com/submission/46gnr4). The [73-triple witness](n10_73.json) gives the lower bound. For the upper bound, the computation rules out a family of 77 triples with 5,334 checked projection refutations and four checked extension refutations. It uses the certified nine-vertex bound and base list below. It neither determines the exact ten-vertex value nor settles the asymptotic problem. The heuristic search did not find a 74-triple witness; that failure does not rule one out.
 
